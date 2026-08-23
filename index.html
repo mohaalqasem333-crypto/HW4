@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            padding: 20px;
+        }
+
+        .mybtn {
+            border: 4px solid green;
+
+          
+            padding: 10px 20px;
+            transition: 0.5s;
+            text-decoration: none;
+        }
+
+        .mybtn:hover
+        {
+            background-color: green;
+            color: white;
+        }
+        ul{
+
+            background-color: yellow;
+           
+        }
+        .myhiding{
+            position: relative;
+        }
+        img{
+            position: absolute;
+            z-index: -1;
+
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+           <a href="" class="mybtn">This is a link</a>
+
+
+           <div class="mylist">
+           <ul>
+            <li>Coffee</li>
+            <li>Tea</li>
+            <li>Coca Cola</li>
+           </ul>
+
+           </div>
+
+
+
+           <div class="myheading">
+            <img src="image.jpg" alt="" width="90px">
+            <h1>This is a heading</h1>
+
+            <p>pecause the image has a z-index of -1, it will be placed behind the text</p>
+           </div>
+
+
+
+    </div>
+ 
+
+
+
+</body>
+
+</html>
